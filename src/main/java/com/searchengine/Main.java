@@ -1,13 +1,12 @@
 package com.searchengine;
 
-/**
- * Hello world!
- *
- */
-public class App 
+
+public class Main 
 {
-    public static void main( String[] args )
-    {
-        System.out.println( "Hello World!" );
+    public static void main( String[] args ){
+        Crawler crawler = new Crawler ("https://sv.wikipedia.org/wiki/Nicaragua");
+        crawler.crawl(50);
+        System.out.println(crawler.getDocument().size());
+    
     }
 }
